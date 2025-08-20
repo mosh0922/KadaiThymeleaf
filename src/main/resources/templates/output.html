@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titleMessage}">Thymeleaf課題</title>
+</head>
+<body>
+    <h1>Thymeleaf課題</h1>
+    <h2 th:text="${titleMessage}">出力画面</h2>
+
+    <p>入力された値: <span th:text="${userInput}">sample</span></p>
+
+    <a th:href="@{/input(previous=${userInput})}">入力画面へ戻る</a>
+</body>
+</html>
